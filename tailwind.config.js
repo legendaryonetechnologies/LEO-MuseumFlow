@@ -1,0 +1,65 @@
+/** @type {import('tailwindcss').Config} */
+export default {
+  darkMode: 'class',
+  content: ['./index.html', './src/**/*.{js,ts,jsx,tsx}'],
+  theme: {
+    extend: {
+      colors: {
+        ink: {
+          50: '#F5F4F2',
+          100: '#E8E6E1',
+          200: '#D1CCC3',
+          300: '#B0A99D',
+          400: '#8A8174',
+          500: '#6B6358',
+          600: '#534C43',
+          700: '#3D3731',
+          800: '#27231F',
+          900: '#171512',
+          950: '#0F0E0C',
+        },
+        sandstone: {
+          50: '#FBF9F5',
+          100: '#F4F0E8',
+          200: '#E9E1D3',
+          300: '#DACCB6',
+          400: '#C4B093',
+          500: '#AD9572',
+          600: '#8F7756',
+          700: '#725D43',
+          800: '#5A4A37',
+          900: '#493D2F',
+        },
+        bronze: {
+          50: '#FBF6EE',
+          100: '#F5E7D2',
+          200: '#E9CCA0',
+          300: '#D8A96A',
+          400: '#C48A45',
+          500: '#A66F30',
+          600: '#8C5825',
+          700: '#704320',
+          800: '#5C371F',
+          900: '#4D2F1C',
+        },
+        verdigris: {
+          50: '#F0F7F5',
+          100: '#D8ECE6',
+          500: '#2F7D6E',
+          600: '#246357',
+          700: '#1C4E45',
+        },
+      },
+      fontFamily: {
+        display: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+        sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
+        mono: ['"JetBrains Mono"', 'ui-monospace', 'monospace'],
+      },
+      boxShadow: {
+        card: '0 1px 3px rgba(23, 21, 18, 0.06), 0 1px 2px rgba(23, 21, 18, 0.04)',
+        elevated: '0 10px 30px -10px rgba(23, 21, 18, 0.14), 0 4px 10px -4px rgba(23, 21, 18, 0.06)',
+      },
+    },
+  },
+  plugins: [],
+};

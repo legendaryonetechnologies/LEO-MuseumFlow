@@ -1,0 +1,125 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    scroll-behavior: smooth;
+  }
+
+  h1, h2, .font-editorial {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+  }
+
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: #C4B093;
+    border-radius: 4px;
+  }
+
+  .dark ::-webkit-scrollbar-thumb {
+    background: #3D3731;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: #8F7756;
+  }
+}
+
+@layer components {
+  .museum-card {
+    @apply bg-white dark:bg-ink-900 border border-sandstone-200 dark:border-ink-800 rounded-xl shadow-card;
+  }
+
+  .museum-card-hover {
+    @apply museum-card transition-all duration-150 hover:border-bronze-300 dark:hover:border-bronze-700 hover:shadow-elevated;
+  }
+
+  .museum-input {
+    @apply w-full rounded-lg border border-sandstone-300 dark:border-ink-700 bg-white dark:bg-ink-950 px-3 py-2 text-sm text-ink-900 dark:text-sandstone-100 placeholder:text-ink-400 dark:placeholder:text-ink-500 focus:outline-none focus:ring-2 focus:ring-bronze-500/40 focus:border-bronze-500 transition-colors disabled:opacity-60 disabled:cursor-not-allowed;
+  }
+
+  .museum-label {
+    @apply block text-xs font-semibold uppercase tracking-wider text-ink-600 dark:text-sandstone-300 mb-1.5;
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg bg-ink-900 hover:bg-ink-800 dark:bg-bronze-500 dark:hover:bg-bronze-400 text-sandstone-50 dark:text-ink-950 font-medium text-sm px-4 py-2 transition-colors focus:outline-none focus:ring-2 focus:ring-bronze-500/50 disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+
+  .btn-bronze {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg bg-bronze-600 hover:bg-bronze-700 text-white font-medium text-sm px-4 py-2 transition-colors focus:outline-none focus:ring-2 focus:ring-bronze-500/50 disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+
+  .btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg border border-sandstone-300 dark:border-ink-700 bg-white dark:bg-ink-900 hover:bg-sandstone-100 dark:hover:bg-ink-800 text-ink-800 dark:text-sandstone-100 font-medium text-sm px-4 py-2 transition-colors focus:outline-none focus:ring-2 focus:ring-bronze-500/40 disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+
+  .btn-ghost {
+    @apply inline-flex items-center justify-center gap-1.5 rounded-lg hover:bg-sandstone-200/70 dark:hover:bg-ink-800 text-ink-700 dark:text-sandstone-200 font-medium text-sm px-3 py-1.5 transition-colors disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+
+  .btn-danger {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg bg-red-700 hover:bg-red-800 text-white font-medium text-sm px-4 py-2 transition-colors focus:outline-none focus:ring-2 focus:ring-red-500/50 disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+
+  .museum-table-th {
+    @apply px-3.5 py-2.5 text-left text-[11px] font-semibold uppercase tracking-wider text-ink-500 dark:text-sandstone-400 border-b border-sandstone-200 dark:border-ink-800 whitespace-nowrap select-none;
+  }
+
+  .museum-table-td {
+    @apply px-3.5 py-2.5 text-sm text-ink-800 dark:text-sandstone-100 border-b border-sandstone-100 dark:border-ink-800/70 align-middle;
+  }
+}
+
+.demo-watermark {
+  position: relative;
+}
+
+.demo-watermark::after {
+  content: 'DEMO';
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  border: 2px solid rgba(140, 88, 37, 0.45);
+  color: rgba(140, 88, 37, 0.65);
+  font-weight: 700;
+  font-size: 11px;
+  letter-spacing: 0.2em;
+  padding: 2px 8px;
+  border-radius: 4px;
+  transform: rotate(6deg);
+  pointer-events: none;
+}
+
+@media print {
+  body {
+    background: white !important;
+    color: #171512 !important;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  .print-only {
+    display: block !important;
+  }
+
+  .print-sheet {
+    box-shadow: none !important;
+    border: 1px solid #d1ccc3 !important;
+    margin: 0 !important;
+    width: 100% !important;
+    max-width: none !important;
+  }
+}
